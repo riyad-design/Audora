@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Audora - Your Music, Your Mood</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2 class="logo">AUDORA</h2>
+
+            <nav>
+                <p class="menu-title">MENU</p>
+
+                <a href="#" class="active">Home</a>
+                <a href="#">Discover</a>
+                <a href="#">My Playlist</a>
+                <a href="#">Favorites</a>
+
+                <p class="menu-title">LIBRARY</p>
+
+                <a href="#">Recently Played</a>
+                <a href="#">My Songs</a>
+            </nav>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <h2>Good Evening 👋</h2>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search your favorite playlist..."
+                >
+
+            </header>
+
+            <section class="welcome">
+
+                <h1>Feel Every Moment.</h1>
+
+                <p>
+                    Discover music that matches your mood.
+                </p>
+
+            </section>
+
+           <section class="playlist-section">
+
+               <div class="section-header">
+                  <h2>Your Playlists</h2>
+
+                  <button id="addPlaylistBtn">
+                          + Create Playlist
+                  </button>
+                </div>
+
+            <div class="playlist-container" id="playlistContainer">
+                
+                    <div class="playlist-card">
+                        <div class="cover purple">☁️</div>
+                        <h3>Chill Vibes</h3>
+                        <p>Relax and enjoy</p>
+                    </div>
+
+                    <div class="playlist-card">
+                        <div class="cover blue">🌊</div>
+                        <h3>Ocean Dreams</h3>
+                        <p>Peaceful moments</p>
+                    </div>
+
+                    <div class="playlist-card">
+                        <div class="cover pink">🌸</div>
+                        <h3>Lovely Days</h3>
+                        <p>Feel the happiness</p>
+                    </div>
+
+                    <div class="playlist-card">
+                        <div class="cover orange">🌅</div>
+                        <h3>Golden Hour</h3>
+                        <p>Beautiful memories</p>
+                    </div>
+
+                </div>
+                    <p id="emptyMessage" hidden>
+                    Playlist tidak ditemukan.
+                    </p>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
