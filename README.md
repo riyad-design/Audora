@@ -18,13 +18,13 @@ uploads/audio/.htaccess Mengurangi risiko eksekusi script pada folder audio.
 PENTING: BACKUP SEBELUM MENGGANTI
 ---------------------------------
 1. Tutup tab Audora.
-2. Salin folder C:\xampp\htdocs\Audora ke folder backup, misalnya Audora_backup.
+2. Salin ffolder C:\xampp\htdocs\Audora ke folder backup, misalnya Audora_backup.
 3. Ekstrak isi folder Audora_My_Songs_Update ke C:\xampp\htdocs\Audora.
 4. Pilih Replace untuk index.php, style.css, script.js.
 5. Salin file PHP baru (song_helpers.php, get_songs.php, create_song.php,
    edit_song.php, delete_song.php) ke folder utama Audora.
 6. Pastikan folder uploads\audio ikut dibuat dan .htaccess berada di dalamnya.
-7. Jangan hapus koneksi.php, get_playlists.php, create_playlist.php,
+7. Jangan hapusd koneksi.php, get_playlists.php, create_playlist.php,
    edit_playlist.php, delete_playlist.php, atau file playlist lainnya.
 
 BUAT TABEL songs (WAJIB, SATU KALI SAJA)
