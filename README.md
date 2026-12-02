@@ -1,5 +1,6 @@
 AUDORA — MY SONGS UPDATE (MP3 + AUDIO URL)
 ===========================================
+<img width="1898" height="940" alt="image" src="https://github.com/user-attachments/assets/3c77fb53-77b8-4052-bd19-a1987c554803" />
 
 ISI PAKET
 ---------
